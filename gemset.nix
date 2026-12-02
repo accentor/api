@@ -1362,12 +1362,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0hc2g9qps8lmhibl5baa91b4qx8wqw872rgwagml78ydj8qacsqw";
+      sha256 = "12g5j493rhr7rr050l9jybmsimnz6vdnikm5my7dr2mahzvd1c3g";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "0.1.5";
+    version = "0.2.0";
   };
   will_paginate = {
     groups = ["default"];
