@@ -50,7 +50,7 @@ end
 
 group :development do
   gem 'annotaterb', '~> 4.26', require: false
-  gem 'rubocop', '~> 1.92', require: false
+  gem 'rubocop', '~> 1.93', require: false
   gem 'rubocop-factory_bot', '~> 2.28', require: false
   gem 'rubocop-minitest', '~> 0.41.0', require: false
   gem 'rubocop-rails', '~> 2.38', require: false
