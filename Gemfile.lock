@@ -124,7 +124,7 @@ GEM
       activesupport (>= 7.0)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.2.2)
+    image_processing (2.3.1)
     io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -313,7 +313,7 @@ DEPENDENCIES
   faker (~> 3.8)
   good_job (~> 4.24)
   has_scope (~> 0.9)
-  image_processing (~> 2.2.2)
+  image_processing (~> 2.3.1)
   mocha (~> 3.1.0)
   pg (>= 1.2.3, < 2.0)
   puma (~> 8.2)
@@ -372,7 +372,7 @@ CHECKSUMS
   good_job (4.24.2) sha256=a65374f4a75634d3951fc28e2ee84ffac80bc2cfe36043b2cfa6441a3021e1e6
   has_scope (0.9.0) sha256=783a93006cf898525bb4899696f1d088c0f6ff897d6df2bf03fdbbe0d0b5124c
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
-  image_processing (2.2.2) sha256=c702311320539bc07eefa6a4614d7f87aec40df0862deb8cc4a876e9e7d72e73
+  image_processing (2.3.1) sha256=e945d18561dfef020ab4e8c1b672bd682642581313605db91332b95f2c7d5f74
   io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   json (3.3.0) sha256=94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a
