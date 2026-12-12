@@ -485,12 +485,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0wrfszkyjxm8qj6fnbc6y06w9bl7gx6n3956xxzc16sk409k20n7";
+      sha256 = "0x2zgln5zf9j2fwmsq0k2dc449k8pmrbdhg8nh505vyzc62x2ig9";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.2.2";
+    version = "2.3.1";
   };
   io-console = {
     groups = ["default" "development" "test"];
