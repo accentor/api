@@ -1214,12 +1214,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "118fdpg7h1ny1fz6kmiyz6gccvwmb23h6bhsi1hdpf7ib4byq8ia";
+      sha256 = "09x4lf0sz1f6mpdj40dr631bp472n9c51xl4rh5mhss25m050ix2";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.3.2";
+    version = "1.3.3";
   };
   simplecov-cobertura = {
     dependencies = ["rexml" "simplecov"];
