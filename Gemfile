@@ -43,7 +43,7 @@ group :test do
 end
 
 group :development, :test do
-  gem 'debug', '~> 1.11'
+  gem 'debug', '~> 1.13'
   gem 'factory_bot_rails', '~> 6.5'
   gem 'faker', '~> 3.8'
 end
